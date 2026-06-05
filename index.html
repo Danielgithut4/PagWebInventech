@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvenTech Automation | Industria 4.0</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="#inicio">🤖 InvenTech</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#soluciones">Soluciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" style="height: 75vh; min-height: 450px; background-color: #111;">
+        <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100" style="background-image: url('https://images.unsplash.com/photo-1565151443333-1a4195224847?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+                    <div class="d-flex align-items-center h-100" style="background: rgba(0, 0, 0, 0.65); position: absolute; width: 100%; top: 0; left: 0;">
+                        <div class="container text-center text-white py-5" style="position: relative; z-index: 10;">
+                            <h1 class="display-3 fw-bold m-0" style="color: #ffffff !important;">InvenTech Automation</h1>
+                            <p class="lead fs-4 my-4" style="color: #ffffff !important;">Llevamos tu fábrica al siguiente nivel con soluciones de vanguardia en Industria 4.0.</p>
+                            <a href="#contacto" class="btn btn-success btn-lg px-4 gap-3" style="color: #ffffff !important; background-color: #198754 !important; border-color: #198754 !important;">Solicitar Presupuesto</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item h-100" style="background-image: url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+                    <div class="d-flex align-items-center h-100" style="background: rgba(0, 0, 0, 0.65); position: absolute; width: 100%; top: 0; left: 0;">
+                        <div class="container text-center text-white py-5" style="position: relative; z-index: 10;">
+                            <h1 class="display-3 fw-bold m-0" style="color: #ffffff !important;">Robótica Avanzada</h1>
+                            <p class="lead fs-4 my-4" style="color: #ffffff !important;">Integración de células robotizadas y cobots de alta precisión.</p>
+                            <a href="#servicios" class="btn btn-success btn-lg px-4 gap-3" style="color: #ffffff !important; background-color: #198754 !important; border-color: #198754 !important;">Ver Servicios</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item h-100" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+                    <div class="d-flex align-items-center h-100" style="background: rgba(0, 0, 0, 0.65); position: absolute; width: 100%; top: 0; left: 0;">
+                        <div class="container text-center text-white py-5" style="position: relative; z-index: 10;">
+                            <h1 class="display-3 fw-bold m-0" style="color: #ffffff !important;">Sistemas Inteligentes</h1>
+                            <p class="lead fs-4 my-4" style="color: #ffffff !important;">Monitorización en tiempo real y Big Data para control total de procesos.</p>
+                            <a href="#soluciones" class="btn btn-success btn-lg px-4 gap-3" style="color: #ffffff !important; background-color: #198754 !important; border-color: #198754 !important;">Explorar Soluciones</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" style="z-index: 15;">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" style="z-index: 15;">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </header>
+
+    <section id="quienes-somos" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-4">Quiénes Somos</h2>
+                    <p class="lead text-muted">En InvenTech nos dedicamos a diseñar e integrar sistemas avanzados de automatización y robótica industrial.</p>
+                    <p>Nuestra misión es optimizar los procesos de manufactura para empresas de sectores como la automoción, logística y alimentación. Ayudamos a nuestros clientes industriales a reducir tiempos de inactividad, mejorar la seguridad operativa y digitalizar sus líneas de producción mediante tecnologías de última generación.</p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" alt="Ingeniera trabajando en el panel de control de un brazo robótico industrial" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Nuestros Servicios Industriales</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <div class="fs-1 text-success mb-3">⚙️</div>
+                            <h5 class="card-title fw-bold">Automatización de Procesos</h5>
+                            <p class="card-text text-muted">Diseño e implementación de líneas automáticas completas para optimizar rendimientos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <div class="fs-1 text-success mb-3">🦾</div>
+                            <h5 class="card-title fw-bold">Integración de Robótica</h5>
+                            <p class="card-text text-muted">Programación e instalación de células robotizadas y brazos colaborativos (Cobots).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <div class="fs-1 text-success mb-3">💻</div>
+                            <h5 class="card-title fw-bold">Programación de PLC</h5>
+                            <p class="card-text text-muted">Desarrollo de lógica de control para las principales marcas del mercado (Siemens, Rockwell, etc.).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <div class="fs-1 text-success mb-3">🔧</div>
+                            <h5 class="card-title fw-bold">Mantenimiento Industrial</h5>
+                            <p class="card-text text-muted">Soporte técnico preventivo y correctivo para minimizar tiempos de parada en planta.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="soluciones" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Productos y Soluciones Tecnológicas</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1617791160536-598cf32026fb?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Pantalla de interfaz HMI con gráficos y sistemas SCADA de monitorización">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Sistemas SCADA Avanzados</h5>
+                            <p class="card-text text-muted">Software centralizado para la adquisición de datos y el control de procesos industriales en tiempo real.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Sensores electrónicos inteligentes instalados en una línea de producción industrial">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Nodos IoT Industrial (IIoT)</h5>
+                            <p class="card-text text-muted">Sensores inteligentes interconectados para la monitorización de variables críticas de tu maquinaria.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1597423498219-04418210827d?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Cuadro eléctrico de control industrial con cableado organizado y protecciones">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Cuadros de Control Eléctrico</h5>
+                            <p class="card-text text-muted">Diseño y montaje de armarios eléctricos bajo normativas internacionales de seguridad industrial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Casos de Éxito</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="p-4 border rounded shadow-sm h-100 bg-white">
+                        <span class="badge bg-success mb-2">Automoción</span>
+                        <h4 class="fw-bold">Célula Robotizada de Soldadura</h4>
+                        <p class="text-muted"><strong>Problema:</strong> Cuello de botella en la fase de soldadura manual de chasis.</p>
+                        <p><strong>Solución:</strong> Implementamos un sistema con dos robots sincronizados de alta velocidad y garras personalizadas.</p>
+                        <p class="text-success fw-bold"><strong>Resultado:</strong> Aumento del 45% en la velocidad de producción y eliminación de fallos de precisión.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="p-4 border rounded shadow-sm h-100 bg-white">
+                        <span class="badge bg-success mb-2">Alimentación</span>
+                        <h4 class="fw-bold">Digitalización y SCADA de Planta</h4>
+                        <p class="text-muted"><strong>Problema:</strong> Falta de trazabilidad en las temperaturas de los tanques de procesado.</p>
+                        <p><strong>Solución:</strong> Desplegamos una red de sensores IIoT y un software SCADA centralizado con registro histórico.</p>
+                        <p class="text-success fw-bold"><strong>Resultado:</strong> Cumplimiento estricto de la normativa sanitaria y reducción del 20% en mermas de producto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="bg-white p-5 rounded shadow">
+                        <h2 class="text-center fw-bold mb-4">Contacto y Presupuestos</h2>
+                        <p class="text-center text-muted mb-4">Escríbenos y un ingeniero especialista se pondrá en contacto contigo.</p>
+                        
+                        <form id="formularioContacto">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Ej. Juan Pérez" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="email" placeholder="nombre@empresa.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="consulta" class="form-label">Tipo de consulta</label>
+                                <select class="form-select" id="consulta" required>
+                                    <option value="" selected disabled>Selecciona una opción...</option>
+                                    <option value="automatizacion">Automatización / PLC</option>
+                                    <option value="robotica">Células Robotizadas</option>
+                                    <option value="scada">Sistemas SCADA / IoT</option>
+                                    <option value="mantenimiento">Mantenimiento y Soporte</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4" placeholder="Describe brevemente las necesidades de tu proyecto..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100 py-2 fs-5">Enviar Solicitud</button>
+                        </form>
+                        
+                        <div id="mensajeAlerta" class="mt-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 InvenTech Automation. Todos los derechos reservados (Ficticio).</p>
+            <p class="text-warning small mb-0">⚠️ <strong>Aviso importante:</strong> Esta página web es una práctica académica realizada con fines educativos. Los datos, proyectos y la empresa mostrados aquí son completamente ficticios.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
